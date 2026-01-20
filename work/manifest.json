@@ -1,0 +1,10 @@
+{
+  "name": "Hex Decoder",
+  "description": "",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "./popup/popup.html",
+    "default_icon": "./images/hex-code.png"
+  }
+}
